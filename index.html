@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Candado Digital – Seguridad digital para estudiantes</title>
+<meta name="claude:search" content="Sitio web educativo en español sobre seguridad digital y uso responsable de las redes sociales para estudiantes de bachillerato. Tiene guías de contraseñas, privacidad, fraudes, ciberacoso y netiqueta, un probador de contraseñas y un cuestionario de autoevaluación. Diseño limpio en tonos verde azulado, adaptable a celular.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f8f9;--surface:#fff;--ink:#102a33;--mute:#4b626b;--line:#d5e0e4;--brand:#0b7a6e;--brand-ink:#fff;--soft:#e2f3f0;--warn:#fff3d6;--warnl:#d99a06;--bad:#fde8e6;--badl:#c93c32;--ok:#e3f5e6;--okl:#2e8b45;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0c1a20;--surface:#13262e;--ink:#e6f1f3;--mute:#9db5bc;--line:#264049;--brand:#3cc3b2;--brand-ink:#06201c;--soft:#12332f;--warn:#3a2f10;--warnl:#e8b53a;--bad:#3a1815;--badl:#ff8a80;--ok:#14301b;--okl:#6fd18a}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0c1a20;--surface:#13262e;--ink:#e6f1f3;--mute:#9db5bc;--line:#264049;--brand:#3cc3b2;--brand-ink:#06201c;--soft:#12332f;--warn:#3a2f10;--warnl:#e8b53a;--bad:#3a1815;--badl:#ff8a80;--ok:#14301b;--okl:#6fd18a}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 Lexend,system-ui,"Segoe UI",Arial,sans-serif}
+header{background:var(--brand);color:var(--brand-ink);padding:1.1rem 1.25rem .9rem}
+header h1{margin:0;font-size:1.35rem;font-weight:700}
+header p{margin:.15rem 0 0;font-size:.9rem;opacity:.9}
+nav{display:flex;gap:.4rem;overflow-x:auto;padding:.6rem 1rem;background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+nav a{flex:none;padding:.4rem .8rem;border-radius:2rem;color:var(--ink);text-decoration:none;font-size:.9rem;border:1px solid transparent}
+nav a:hover{background:var(--soft)}
+nav a[aria-current=page]{background:var(--brand);color:var(--brand-ink);font-weight:500}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--warnl);outline-offset:2px}
+main{max-width:760px;margin:0 auto;padding:1.5rem 1.25rem 3rem}
+h2{font-size:1.7rem;line-height:1.25;margin:.2rem 0 .6rem}
+h3{font-size:1.1rem;margin:1.6rem 0 .4rem}
+p{margin:.5rem 0}
+ul,ol{padding-left:1.25rem}li{margin:.3rem 0}
+.lead{font-size:1.1rem;color:var(--mute)}
+.hero{padding:.5rem 0 1rem}
+.hero h2{font-size:2.1rem}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:.7rem;margin-top:1rem}
+.tile{display:block;padding:.9rem 1rem;background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:.4rem;text-decoration:none;color:var(--ink)}
+.tile:hover{background:var(--soft)}.tile b{display:block}.tile span{font-size:.88rem;color:var(--mute)}
+.note{padding:.8rem 1rem;border-left:5px solid var(--brand);background:var(--soft);border-radius:.3rem;margin:1rem 0}
+.warn{background:var(--warn);border-color:var(--warnl)}.bad{background:var(--bad);border-color:var(--badl)}
+dl{margin:.5rem 0}dt{font-weight:700;margin-top:.8rem}dd{margin:.1rem 0 0;color:var(--mute)}
+input[type=text],input[type=password]{width:100%;padding:.7rem .9rem;font:inherit;border:2px solid var(--line);border-radius:.4rem;background:var(--surface);color:var(--ink)}
+.bar{height:12px;border-radius:6px;background:var(--line);overflow:hidden;margin:.7rem 0 .3rem}
+.bar i{display:block;height:100%;width:0;background:var(--badl);transition:width .25s,background .25s}
+button{font:inherit;cursor:pointer;border-radius:.4rem;border:2px solid var(--brand);background:var(--brand);color:var(--brand-ink);padding:.6rem 1.1rem;font-weight:500}
+button.alt{background:transparent;color:var(--ink);border-color:var(--line)}
+.opt{display:block;width:100%;text-align:left;margin:.45rem 0;background:var(--surface);color:var(--ink);border:2px solid var(--line);font-weight:400}
+.opt:hover:not(:disabled){border-color:var(--brand)}
+.opt.right{background:var(--ok);border-color:var(--okl)}.opt.wrong{background:var(--bad);border-color:var(--badl)}
+.fb{margin-top:.8rem;min-height:1.5rem}
+footer{max-width:760px;margin:0 auto;padding:1.2rem 1.25rem 2rem;border-top:1px solid var(--line);color:var(--mute);font-size:.85rem}
+footer p{margin:.15rem 0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><h1>Candado Digital</h1><p>Guía de seguridad digital para estudiantes de la Unidad Educativa Dr. José Ochoa León</p></header>
+<nav id="nav" aria-label="Secciones"></nav>
+<main id="main" tabindex="-1"></main>
+<footer>
+<p>Proyecto Didáctico-Demostrativo – Formación en Centros de Trabajo 2026.</p>
+<p>Autora: Samantha Maylin Ponce Mayaguari, 3.º de Bachillerato en Informática, paralelo “B”.</p>
+<p>Docente tutora: Msc. Sherezade Ochoa Minchala.</p>
+</footer>
+<script>
+const S={
+inicio:{t:"Inicio",h:`<div class="hero"><h2>Tu vida digital también necesita candado</h2><p class="lead">Aquí aprendes, en pocos minutos, a proteger tus cuentas, cuidar tu privacidad, reconocer engaños y actuar si alguien te molesta en internet.</p></div>
+<div class="tiles">
+<a class="tile" href="#seguridad"><b>¿Qué es la seguridad digital?</b><span>Las amenazas más comunes</span></a>
+<a class="tile" href="#contrasenas"><b>Contraseñas seguras</b><span>Prueba qué tan fuerte es la tuya</span></a>
+<a class="tile" href="#privacidad"><b>Privacidad y huella digital</b><span>Qué publicar y qué no</span></a>
+<a class="tile" href="#fraudes"><b>Fraudes y phishing</b><span>Señales de alerta</span></a>
+<a class="tile" href="#ciberacoso"><b>Ciberacoso</b><span>Cómo actuar y pedir ayuda</span></a>
+<a class="tile" href="#responsable"><b>Uso responsable</b><span>Respeto, información y equilibrio</span></a>
+<a class="tile" href="#autoevaluacion"><b>Autoevaluación</b><span>8 preguntas para comprobar lo aprendido</span></a>
+<a class="tile" href="#ayuda"><b>Ayuda y contactos</b><span>A quién acudir</span></a>
+</div>
+<div class="note"><b>Idea central:</b> la tecnología no es el enemigo. Con algunos hábitos sencillos puedes disfrutar de internet con mucha más tranquilidad.</div>`},
+seguridad:{t:"¿Qué es la seguridad digital?",h:`<h2>¿Qué es la seguridad digital?</h2>
+<p class="lead">Son los hábitos y herramientas que protegen tu información, tus cuentas y tus dispositivos de accesos no autorizados, daños o engaños.</p>
+<h3>Qué se busca proteger</h3>
+<ul><li><b>Confidencialidad:</b> que solo vean tu información las personas que deben verla.</li><li><b>Integridad:</b> que nadie cambie tus datos sin tu permiso.</li><li><b>Disponibilidad:</b> que puedas usar tus cuentas y archivos cuando los necesites.</li></ul>
+<h3>Amenazas más comunes</h3>
+<dl><dt>Phishing</dt><dd>Mensajes o páginas falsas que imitan a una empresa o persona para robarte datos.</dd>
+<dt>Malware</dt><dd>Programas dañinos (virus, troyanos, ransomware) que dañan o bloquean tu equipo.</dd>
+<dt>Robo de cuentas</dt><dd>Alguien entra a tu cuenta porque tu contraseña era débil o fue filtrada.</dd>
+<dt>Ingeniería social</dt><dd>Te manipulan con prisa, miedo o promesas para que entregues información.</dd>
+<dt>Suplantación de identidad</dt><dd>Alguien se hace pasar por ti con tu nombre o tus fotos.</dd>
+<dt>Redes wifi públicas</dt><dd>En redes abiertas otras personas podrían interceptar lo que envías.</dd></dl>
+<h3>Hábitos básicos</h3>
+<ol><li>Mantén actualizados el celular, el computador y las aplicaciones.</li><li>Instala aplicaciones solo desde tiendas oficiales.</li><li>Usa antivirus en el computador.</li><li>Desconfía de mensajes inesperados.</li><li>Evita bancos o compras en wifi pública; usa tus datos móviles.</li></ol>`},
+contrasenas:{t:"Contraseñas seguras",h:`<h2>Contraseñas seguras</h2>
+<p class="lead">Tu contraseña es la llave de tu vida digital. Una buena llave es larga, única y solo tuya.</p>
+<ul><li><b>Largas:</b> usa una frase de 4 palabras o más que puedas recordar.</li><li><b>Únicas:</b> una contraseña distinta para cada cuenta, así si roban una no pierdes todas.</li><li><b>Privadas:</b> no las compartas, ni con tus mejores amigos.</li><li><b>Sin datos obvios:</b> evita tu nombre, fecha de nacimiento o “123456”.</li><li><b>Con verificación en dos pasos:</b> actívala en tu correo y redes. Aunque alguien tenga tu clave, necesitará el código de tu celular.</li></ul>
+<h3>Prueba qué tan fuerte es una contraseña</h3>
+<div class="note warn">Para practicar, escribe una clave de ejemplo. <b>No escribas tu contraseña real.</b> Nada se guarda ni se envía.</div>
+<label for="pw">Contraseña de ejemplo</label>
+<input id="pw" type="text" autocomplete="off" spellcheck="false" placeholder="Escribe aquí una clave de ejemplo">
+<div class="bar" aria-hidden="true"><i id="meter"></i></div>
+<p id="pwmsg" aria-live="polite">Escribe algo para ver el resultado.</p>
+<p><b>Ejemplo de frase segura:</b> “mi perro come mango en la playa”. Es larga y fácil de recordar.</p>`},
+privacidad:{t:"Privacidad y huella digital",h:`<h2>Privacidad y huella digital</h2>
+<p class="lead">Todo lo que haces en internet deja un rastro: publicaciones, comentarios, “me gusta” y fotos. A eso se le llama huella digital, y puede durar años.</p>
+<h3>Datos que es mejor no publicar</h3>
+<ul><li>Tu dirección, número de teléfono y cédula.</li><li>Tu horario de clases y tu ubicación en tiempo real.</li><li>Fotos de documentos, tickets o claves.</li><li>Datos de tu familia o de otras personas sin su permiso.</li></ul>
+<h3>Configura tus redes</h3>
+<ul><li>Usa perfil privado cuando sea posible.</li><li>Elige quién puede ver tus publicaciones, escribirte y etiquetarte.</li><li>Desactiva la ubicación en las fotos.</li><li>Acepta solo a personas que conoces en la vida real.</li><li>Revisa cada cierto tiempo las aplicaciones conectadas a tus cuentas.</li></ul>
+<div class="note"><b>Tres preguntas antes de publicar:</b><ol><li>¿Lo diría o mostraría en persona?</li><li>¿Me sentiría bien si mi familia o mis docentes lo vieran dentro de diez años?</li><li>¿Podría molestar o poner en riesgo a otra persona?</li></ol>Si alguna respuesta te hace dudar, mejor no lo publiques.</div>`},
+fraudes:{t:"Fraudes y phishing",h:`<h2>Fraudes y phishing</h2>
+<p class="lead">Los estafadores no siempre “hackean”: muchas veces te convencen de que les entregues tus datos tú mismo.</p>
+<h3>Señales de alerta</h3>
+<ul><li><b>Urgencia:</b> “tu cuenta será cerrada hoy”.</li><li><b>Premios inesperados:</b> “ganaste un celular”.</li><li><b>Enlaces raros</b> o direcciones parecidas a las reales pero con letras cambiadas.</li><li><b>Errores de redacción</b> y logos de mala calidad.</li><li><b>Pedidos de claves o códigos</b> de verificación. Nadie serio te los pedirá.</li></ul>
+<h3>Engaños frecuentes</h3>
+<dl><dt>“Verifica tu cuenta”</dt><dd>Un enlace falso que copia la página de inicio de sesión para robar tu clave.</dd>
+<dt>Soporte técnico falso</dt><dd>Alguien dice ser de la empresa y te pide instalar un programa o darle un código.</dd>
+<dt>Ofertas demasiado buenas</dt><dd>Precios imposibles para que pagues y nunca recibas nada.</dd>
+<dt>Un amigo que pide dinero</dt><dd>Su cuenta pudo ser robada. Confirma llamándolo por otro medio.</dd></dl>
+<div class="note warn"><b>Qué hacer:</b> detente, no abras el enlace, no respondas, confirma por otro canal, bloquea y reporta el mensaje, y avisa a un adulto de confianza. Si ya entregaste una clave, cámbiala de inmediato.</div>`},
+ciberacoso:{t:"Ciberacoso",h:`<h2>Ciberacoso</h2>
+<p class="lead">Es cuando una persona o un grupo agrede, humilla, amenaza o excluye a alguien de forma repetida usando mensajes, redes sociales o juegos en línea.</p>
+<h3>Cómo puede verse</h3>
+<ul><li>Insultos o burlas en chats y comentarios.</li><li>Difundir fotos, videos o rumores para avergonzar.</li><li>Sacar a alguien de un grupo a propósito.</li><li>Crear perfiles falsos para molestar o hacerse pasar por otra persona.</li></ul>
+<div class="note bad"><b>Si te pasa a ti, no es tu culpa.</b> La responsabilidad siempre es de quien agrede.</div>
+<h3>Qué hacer si lo sufres</h3>
+<ol><li>No respondas a las agresiones.</li><li>Guarda pruebas: capturas de pantalla con fecha y nombre de usuario.</li><li>Bloquea y reporta a la persona en la plataforma.</li><li>Cuéntalo cuanto antes a tu familia, un docente o el DECE.</li></ol>
+<h3>Si ves que le pasa a otra persona</h3>
+<ul><li>No reenvíes ni “le des like” al contenido ofensivo.</li><li>Escríbele a la persona afectada para apoyarla.</li><li>Avisa a un adulto o al DECE. Ayudar no es “chismear”.</li></ul>`},
+responsable:{t:"Uso responsable",h:`<h2>Uso responsable de las redes</h2>
+<p class="lead">Usar bien las redes es cuidar tu seguridad, respetar a los demás y mantener el equilibrio en tu vida.</p>
+<h3>Netiqueta: normas de respeto en línea</h3>
+<ul><li>Saluda y habla con respeto, como lo harías en persona.</li><li>No escribas en mayúsculas sostenidas: parece que gritas.</li><li>No insultes ni te burles. Respeta las opiniones distintas.</li><li>Pide permiso antes de subir fotos o videos de otras personas.</li></ul>
+<h3>Verifica antes de compartir</h3>
+<p>Hazte estas preguntas: ¿quién lo publica?, ¿cita fuentes?, ¿otros medios confiables lo confirman?, ¿cuándo se publicó?, ¿qué intención tiene? Si no puedes comprobarlo, no lo compartas.</p>
+<h3>Contacto con desconocidos</h3>
+<ul><li>Hay perfiles falsos: alguien puede mentir sobre su edad o identidad.</li><li>No entregues datos personales ni fotos íntimas.</li><li>No aceptes encuentros a solas con alguien que solo conoces por internet.</li><li>Si una conversación te da miedo o presión, termínala, guarda las pruebas y cuéntalo a un adulto de confianza.</li></ul>
+<h3>Equilibrio digital</h3>
+<ul><li>Define horarios de uso y desactiva notificaciones que distraen.</li><li>Evita el celular antes de dormir.</li><li>Dedica tiempo al estudio, al deporte y a la familia.</li></ul>`},
+autoevaluacion:{t:"Autoevaluación",h:`<h2>Autoevaluación</h2><div id="quiz"></div>`},
+ayuda:{t:"Ayuda y contactos",h:`<h2>Ayuda y contactos</h2>
+<p class="lead">Nunca tienes que resolver solo un problema en internet. Pedir ayuda a tiempo es lo más inteligente que puedes hacer.</p>
+<ul><li><b>Tu familia:</b> cuéntales qué pasó; ellos pueden ayudarte a reportar y a recuperar cuentas.</li><li><b>Tus docentes tutores:</b> están para escucharte y orientarte.</li><li><b>El DECE de la institución:</b> el Departamento de Consejería Estudiantil atiende situaciones de acoso, presión o malestar.</li><li><b>Plataformas:</b> usa las opciones de “bloquear” y “reportar” en cada red social.</li></ul>
+<div class="note bad"><b>Si estás en peligro inmediato</b> o alguien te amenaza, llama al <b>911</b> (ECU 911).</div>
+<h3>Si crees que te robaron una cuenta</h3>
+<ol><li>Intenta recuperarla desde la opción “¿Olvidaste tu contraseña?”.</li><li>Cambia la contraseña por una larga y nueva.</li><li>Activa la verificación en dos pasos y cierra sesiones abiertas.</li><li>Avisa a tus contactos para que no caigan en mensajes falsos.</li></ol>`}
+};
+const Q=[
+["¿Cuál es la contraseña más segura?",["12345678","tu fecha de nacimiento","mi perro come mango en la playa","tu nombre y apellido"],2,"Las frases largas son más difíciles de adivinar y fáciles de recordar."],
+["Recibes un mensaje: “Ganaste un celular, ingresa al enlace con tu usuario y clave”. ¿Qué haces?",["Ingreso rápido para no perderlo","No abro el enlace y lo reporto","Lo reenvío a mis amigos","Doy mis datos, pero solo una vez"],1,"Es un intento de phishing: los premios inesperados que piden datos son una señal de alerta."],
+["¿Para qué sirve la verificación en dos pasos?",["Para que la cuenta cargue más rápido","Para pedir un segundo comprobante además de la clave","Para borrar publicaciones antiguas","Para ver quién te sigue"],1,"Aunque alguien conozca tu contraseña, necesitará el segundo paso para entrar."],
+["¿Qué es la huella digital?",["El rastro de datos que dejas al usar internet","La marca de tu dedo en el celular","Un tipo de virus","Una configuración del wifi"],0,"Publicaciones, comentarios y “me gusta” forman un rastro que puede durar años."],
+["Alguien te insulta repetidamente en un grupo. ¿Qué es lo más recomendable?",["Responder con más insultos","Borrar todo y no contar nada","Guardar pruebas, bloquear, reportar y avisar a un adulto","Esperar a que se aburra"],2,"Guardar evidencia y pedir ayuda permite que los adultos actúen."],
+["Un amigo te escribe por chat pidiendo dinero con urgencia. ¿Qué haces?",["Le envío el dinero","Lo llamo o le hablo por otro medio para confirmar","Le doy mi clave","Lo ignoro y publico el mensaje"],1,"Su cuenta pudo haber sido robada. Confirmar por otro canal evita estafas."],
+["Antes de compartir una noticia sorprendente, lo mejor es:",["Compartirla rápido","Verificar quién la publica y si otros medios la confirman","Esperar a que otros la compartan","Cambiar el título"],1,"Verificar evita que difundas información falsa."],
+["Una persona que conociste solo en línea quiere verte a solas. Lo mejor es:",["Ir, porque parece amable","Ir sin avisar a nadie","No aceptar y contarlo a un adulto de confianza","Pedirle más fotos antes"],2,"Hay perfiles falsos. No aceptes encuentros a solas y avisa a un adulto."]
+];
+const nav=document.getElementById('nav'),main=document.getElementById('main');
+nav.innerHTML=Object.keys(S).map(k=>`<a href="#${k}" data-k="${k}">${S[k].t}</a>`).join('');
+function route(first){
+  let k=location.hash.slice(1);if(!S[k])k='inicio';
+  main.innerHTML=S[k].h;
+  nav.querySelectorAll('a').forEach(a=>{if(a.dataset.k===k){a.setAttribute('aria-current','page');a.scrollIntoView({inline:'center',block:'nearest'})}else a.removeAttribute('aria-current')});
+  document.title=(k==='inicio'?'':S[k].t+' – ')+'Candado Digital';
+  if(k==='contrasenas')initPw();
+  if(k==='autoevaluacion')initQuiz();
+  if(!first){window.scrollTo(0,0);main.focus({preventScroll:true})}
+}
+function initPw(){
+  const i=document.getElementById('pw'),m=document.getElementById('meter'),t=document.getElementById('pwmsg');
+  i.addEventListener('input',()=>{
+    const v=i.value;if(!v){m.style.width='0';t.textContent='Escribe algo para ver el resultado.';return}
+    let s=0;s+=Math.min(v.length,20)*3;
+    [/[a-záéíóúñ]/,/[A-ZÁÉÍÓÚÑ]/,/\d/,/[^A-Za-z0-9áéíóúñÁÉÍÓÚÑ ]/,/ /].forEach(r=>{if(r.test(v))s+=8});
+    if(/^(.)\1+$/.test(v)||/(1234|abcd|qwer|password|contraseña)/i.test(v))s=Math.min(s,25);
+    s=Math.min(s,100);
+    const lv=s<40?['Débil','var(--badl)','Es muy fácil de adivinar. Hazla más larga.']:s<70?['Regular','var(--warnl)','Mejora: agrega más palabras o longitud.']:['Fuerte','var(--okl)','Buena. Recuerda usar una distinta en cada cuenta.'];
+    m.style.width=s+'%';m.style.background=lv[1];t.textContent=lv[0]+'. '+lv[2];
+  });
+}
+function initQuiz(){
+  const box=document.getElementById('quiz');let n=0,pts=0;
+  function show(){
+    if(n>=Q.length){
+      const msg=pts>=7?'Excelente: ya cuidas muy bien tu vida digital.':pts>=5?'Bien: repasa las secciones donde fallaste.':'Buen comienzo: vuelve a leer las secciones y prueba otra vez.';
+      box.innerHTML=`<div class="note"><b>Tu resultado: ${pts} de ${Q.length}.</b><br>${msg}</div><button id="again">Intentar de nuevo</button> <a href="#inicio"><button class="alt">Volver al inicio</button></a>`;
+      document.getElementById('again').onclick=()=>{n=0;pts=0;show()};return}
+    const q=Q[n];
+    box.innerHTML=`<p>Pregunta ${n+1} de ${Q.length}</p><h3 style="margin-top:.2rem">${q[0]}</h3>`+q[1].map((o,i)=>`<button class="opt" data-i="${i}">${o}</button>`).join('')+`<div class="fb" id="fb" aria-live="polite"></div>`;
+    box.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+      const i=+b.dataset.i;box.querySelectorAll('.opt').forEach(x=>x.disabled=true);
+      box.querySelectorAll('.opt')[q[2]].classList.add('right');
+      if(i===q[2]){pts++}else b.classList.add('wrong');
+      document.getElementById('fb').innerHTML=`<p><b>${i===q[2]?'¡Correcto!':'No exactamente.'}</b> ${q[3]}</p><button id="next">${n+1<Q.length?'Siguiente pregunta':'Ver resultado'}</button>`;
+      document.getElementById('next').onclick=()=>{n++;show()};
+    });
+  }
+  show();
+}
+window.addEventListener('hashchange',()=>route(false));
+route(true);
+</script>
+</body>
+</html>
